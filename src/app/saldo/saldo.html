@@ -1,0 +1,20 @@
+ <mat-tab-group>
+            <mat-tab label="INGRESOS">
+                <section class="card ingreso-tab">
+                    <h1 class="titulo">Tus ingresos son de </h1>
+                    <p class="cantidad">{{ingresos | currency : '$'}}</p>
+                </section>
+            </mat-tab>
+            <mat-tab label="GASTOS"> 
+                <section class="card ingreso-tab">
+                    <h1 class="titulo">Tus gastos son de </h1>
+                    <p class="cantidad">{{gastos | currency : '$'}}</p>
+                </section>
+            </mat-tab>
+            <mat-tab label="SALDO">
+                <section class="card ingreso-tab">
+                    <h1 class="titulo">Tu saldo es de </h1>
+                    <p class="cantidad">{{saldo | currency : '$'}}</p>
+                </section>
+            </mat-tab>
+        </mat-tab-group>

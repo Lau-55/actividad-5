@@ -1,0 +1,21 @@
+<div class="contenido">
+    <div class="container">
+        <p class="titulo">INICIA SESION CON NOSTRAS</p>
+        <form> 
+                <div class="campos">
+                    <div>
+                    <input type="email" placeholder="Ingresa tu usuario" [(ngModel)]= "user" id="user" name="user">
+                        <p class="alerta" *ngIf="showUser">El usario no puede quedar vacio</p>
+                    </div>
+                    <div>
+                    <input type="password" placeholder="Ingresa contraseña" name="password" [(ngModel)]= "password">
+                        <p class="alerta" *ngIf="showPassword">La contraseña no puede quedar vacia</p>
+                    </div>
+                </div>
+                
+        </form> 
+        <button (click)="login()">Ingresar</button>
+    </div>
+
+
+    

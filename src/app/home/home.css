@@ -1,0 +1,18 @@
+div{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    background-color: white;  
+    background: linear-gradient(90deg,#8443cadc,#b583f0,#e6d5f7); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+h1{
+    font-size: 95px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+p{
+    font-size: 40px;
+    font-family: 'Franklin Gothic', 'Arial Narrow', Arial, sans-serif
+}

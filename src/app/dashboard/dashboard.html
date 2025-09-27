@@ -1,0 +1,30 @@
+<div class="todo">
+    <div class="perfil">
+            <div class="datos">
+                <img src="images/perfil.png">
+                <p class="nombre">Laura Mayorga</p>
+            </div>
+            <div class="funciones">
+                <div class="funcion">
+                    <mat-icon style="scale:1.5;">currency_exchange</mat-icon><p>Pagos de servicio</p>
+                </div>
+                <div class="funcion">
+                    <mat-icon style="scale:1.5;">account_balance_wallet</mat-icon><p>Bolsillo de ahorro</p>
+                </div>
+                <button (click)="Direccionar()">
+                    <mat-icon style="scale:2.0;">attach_money</mat-icon>
+                    Conocer saldo
+                </button>
+                <div class="funcion">
+                    <mat-icon style="scale:1.5;">article</mat-icon><p>Certificados tributarios</p>
+                </div>
+            </div>
+            <a href="/login" class="salir">
+                <mat-icon style="scale:1.5;">logout</mat-icon><p>Cerrar sesion</p>
+            </a>
+    </div>
+    <div class="respuesta">
+        @if (direccion) {<app-home></app-home>}
+        @else {<app-saldo></app-saldo>}
+    </div>
+</div>
